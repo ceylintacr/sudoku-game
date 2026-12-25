@@ -36,7 +36,7 @@
 *.unitypackage
 *.app
 [Ww]eb[Bb]uild*/
-[Ww]eb[Gg][Ll]*/
+/[Ww]eb[Gg][Ll]*/
 
 # ────────── OS ──────────
 .DS_Store
