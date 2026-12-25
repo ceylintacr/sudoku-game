@@ -1,5 +1,6 @@
 # Sudoku
 
+[![Oyna](https://img.shields.io/badge/oyna-taray%C4%B1c%C4%B1da-A8455F)](https://ceylintacr.github.io/sudoku-game/)
 ![Unity 6.3](https://img.shields.io/badge/Unity-6.3-222222?logo=unity&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-9B4F72)
 ![Türkçe ve İngilizce](https://img.shields.io/badge/dil-T%C3%BCrk%C3%A7e%20%7C%20English-6F8F72)
@@ -7,6 +8,8 @@
 [English](README.md) · **Türkçe**
 
 Aklındaki fikri ayrı bir dalda deneyip sonra ekleyebildiğin ya da vazgeçebildiğin bir sudoku oyunu. Bulmacanın zorluğunu boş hücre sayısı değil, çözmek için gereken teknikler belirliyor.
+
+**[Tarayıcıda oyna](https://ceylintacr.github.io/sudoku-game/)**: ilk açılışta yaklaşık 17 MB iner.
 
 <p align="center"><img src="docs/screens.png" alt="Menü, notlu oyun, dal modu ve kazanma ekranı"></p>
 <p align="center"><sub>Menü, notlar, dal modu ve kazanma ekranı. Oynanışı gösteren GIF <a href="docs/demo.gif">burada</a>.</sub></p>
@@ -47,6 +50,7 @@ Klasörü Unity 6.3 (`6000.3.25f1`) ile aç, `Assets/Scenes/SampleScene.unity` s
 
 ```
 Assets/
+├── Editor/          web sürümünü alan menü komutu
 ├── Scenes/          tek sahne
 ├── Scripts/
 │   ├── Game/        kurallar, bulmaca üretici ve değerlendirici, Unity kodu yok

@@ -1,5 +1,6 @@
 # Sudoku
 
+[![Play](https://img.shields.io/badge/play-in%20the%20browser-A8455F)](https://ceylintacr.github.io/sudoku-game/)
 ![Unity 6.3](https://img.shields.io/badge/Unity-6.3-222222?logo=unity&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-9B4F72)
 ![English and Turkish](https://img.shields.io/badge/language-English%20%7C%20T%C3%BCrk%C3%A7e-6F8F72)
@@ -7,6 +8,8 @@
 **English** · [Türkçe](README.tr.md)
 
 A sudoku game where you can try an idea on a separate branch, then keep it or throw it away. The difficulty of a puzzle is set by the solving techniques it needs, not by how many cells are empty.
+
+**[Play it in the browser](https://ceylintacr.github.io/sudoku-game/)**: the first load is about 17 MB.
 
 <p align="center"><img src="docs/demo.gif" alt="Taking notes, trying a digit on a branch, discarding it and finishing the puzzle" width="360"></p>
 <p align="center"><sub>The board turns lilac on a branch. The digit does not fit, so the branch is discarded and the board is back as it was.</sub></p>
@@ -47,6 +50,7 @@ Open the folder with Unity 6.3 (`6000.3.25f1`), open `Assets/Scenes/SampleScene.
 
 ```
 Assets/
+├── Editor/          menu command that makes the web build
 ├── Scenes/          the single scene
 ├── Scripts/
 │   ├── Game/        rules, puzzle generator and grader, no Unity code
